@@ -1,4 +1,4 @@
-[![Logo](https://raw.githubusercontent.com/LassaInora/LassaInora/refs/heads/project-icon/pratik/logo.png)](https://github.com/LassaInora/Pratik)
+[![Logo](https://raw.githubusercontent.com/LassaInora/LassaInora/refs/heads/project-icon/pratik/logo.png)](https://github.com/LassaInora/Pratik/wiki)
 
 # Navigation
 
