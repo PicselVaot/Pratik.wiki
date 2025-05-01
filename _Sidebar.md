@@ -2,9 +2,9 @@
 
 # Navigation
 
-* [color]()
+* [color](https://github.com/LassaInora/Pratik/wiki/Module-color)
   * class
-    * [Color]()
+    * [Color](https://github.com/LassaInora/Pratik/wiki/class-Color)
 * [functions]()
   * decorator
     * [deprecated]()
