@@ -1,7 +1,9 @@
 [![Logo](https://raw.githubusercontent.com/LassaInora/LassaInora/refs/heads/project-icon/pratik/logo.png)](https://github.com/LassaInora/Pratik/wiki)
 
 # Navigation
-
+## Installation
+* [How to install the library]()
+## Library Interface
 * [color](https://github.com/LassaInora/Pratik/wiki/Module-color)
   * class
     * [Color](https://github.com/LassaInora/Pratik/wiki/Class-Color)
