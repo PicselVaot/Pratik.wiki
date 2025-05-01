@@ -4,7 +4,7 @@
 
 * [color](https://github.com/LassaInora/Pratik/wiki/Module-color)
   * class
-    * [Color](https://github.com/LassaInora/Pratik/wiki/class-Color)
+    * [Color](https://github.com/LassaInora/Pratik/wiki/Class-Color)
 * [functions]()
   * decorator
     * [deprecated]()
