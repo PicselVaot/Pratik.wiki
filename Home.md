@@ -19,8 +19,8 @@ ___
 terminal menu manager, a Singleton class, a simple logging tool, a progress bar, and much more!
 
 > **How to use**
->> * [Installation]()
->> * [Library Interface]()
+>> * [Installation](https://github.com/LassaInora/Pratik/wiki/How-to-install-the-library)
+>> * [Quickstart and first steps]()
 
 > **Contributors**
 >> Library created by

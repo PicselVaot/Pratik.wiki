@@ -2,8 +2,9 @@
 
 # Navigation
 ## Installation
-* [How to install the library]()
+* [How to install the library](https://github.com/LassaInora/Pratik/wiki/How-to-install-the-library)
 ## Library Interface
+### [Modules]()
 * [color](https://github.com/LassaInora/Pratik/wiki/Module-color)
   * class
     * [Color](https://github.com/LassaInora/Pratik/wiki/Class-Color)
