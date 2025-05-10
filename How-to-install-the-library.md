@@ -1,6 +1,6 @@
 # Prerequisites
 
-Pratik "Pratik" is only compatible with python 3.7 and above.
+Pratik is only compatible with python 3.7 and above.
 
 # Installing
 
