@@ -20,7 +20,7 @@ terminal menu manager, a Singleton class, a simple logging tool, a progress bar,
 
 > **How to use**
 >> * [Installation](https://github.com/LassaInora/Pratik/wiki/How-to-install-the-library)
->> * [Quickstart and first steps]()
+>> * [Quickstart and first steps](https://github.com/LassaInora/Pratik/wiki/Quickstart-and-first-steps)
 
 > **Contributors**
 >> Library created by
