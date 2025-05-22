@@ -9,7 +9,7 @@
 
 ## Library Interface
 
-### [Modules]()
+### Modules
 
 * [color](https://github.com/LassaInora/Pratik/wiki/color#module-color)
     * class
@@ -45,7 +45,7 @@
     * variables
         * [STOP](https://github.com/LassaInora/Pratik/wiki/text#variable-stop)
 
-### functions
+### Functions
 
 * [clear](https://github.com/LassaInora/Pratik/wiki/functions#function-clear)
 * [enter](https://github.com/LassaInora/Pratik/wiki/functions#function-enter)
